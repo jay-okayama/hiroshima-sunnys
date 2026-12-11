@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>広島サニーズ</title>
+<meta name="claude:search" content="広島市の小学生軟式野球クラブのホームページ。チーム紹介、練習風景の写真ギャラリー、練習日と練習場所、部員募集と体験のご案内、チームのあゆみ、お問い合わせ先をまとめた一枚のサイト。黒と空色を基調に、夕焼け色のトップに写真を重ねて並べた少年野球チームのウェブサイト。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Kaushan+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 明るく元気、でも保護者が安心できる誠実さ
+   IDEA: 夕方のグラウンド ― 練習が終わる頃の太陽とダイヤモンド
+   PICTURE: 夕日を背にしたダイヤモンドと、ボールの縫い目
+   COLOUR/TYPE: 夜の黒 #101218、空色 #3fb0e8、夕日オレンジ #ff8a3d / Dela Gothic One + Zen Kaku Gothic New
+   LAYOUT: 全幅の帯を重ねる。スマホで縦一列 */
+:root{color-scheme:light dark;--bg:light-dark(#f6f8fb,#0c0e13);--card:light-dark(#fff,#161a22);--ink:light-dark(#101218,#eef2f7);--sub:light-dark(#4a5361,#a9b3c2);--line:light-dark(#dfe5ee,#262c38);--sky:#3fb0e8;--sun:#ff8a3d;--night:#101218}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;font-weight:400;line-height:1.2;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,4.5vw,40px);margin-bottom:20px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.wrap{max-width:1100px;margin:auto}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--night);color:#fff;display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font-family:"Kaushan Script",cursive;font-size:26px;color:var(--sky);text-decoration:none;line-height:1}
+.logo small{font:700 11px "Zen Kaku Gothic New";color:#fff;display:block;letter-spacing:.05em}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.links a{flex:none;text-decoration:none;font-size:14px;font-weight:700;padding:10px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center}
+.links a:hover,.links a:focus-visible{background:#ffffff1a}
+.links a.cta{background:var(--sun);color:#1a0d00}
+@media(max-width:600px){.links{margin-left:0;width:100%}}
+</style>
+<nav>
+  <a class="logo" href="#top">Sunnys<small>広島サニーズ</small></a>
+  <div class="links">
+    <a href="#about">チーム紹介</a><a href="#photos">写真</a><a href="#practice">練習</a><a href="#history">あゆみ</a><a class="cta" href="#join">体験申込み</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:linear-gradient(180deg,#0f1b33 0%,#2a3d6b 45%,#ff8a3d 100%);color:#fff;position:relative;overflow:hidden;padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;padding:clamp(36px,6vw,72px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.1}
+.hero h1 span{font-family:"Kaushan Script",cursive;color:var(--sky);display:block;font-size:1.15em;text-shadow:0 3px 0 #0c1424}
+.hero p{font-size:17px;max-width:30em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:900;text-decoration:none}
+.btn.a{background:var(--sun);color:#1a0d00}.btn.b{border:2px solid #fff}
+.collage{position:relative;height:clamp(300px,40vw,440px);margin-bottom:20px}
+.collage figure{position:absolute;margin:0;background:#fff;padding:8px 8px 26px;border-radius:6px;box-shadow:0 14px 30px #0006;width:46%}
+.collage img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.p1{left:0;top:12%;transform:rotate(-6deg)}.p2{left:27%;top:0;z-index:2;transform:rotate(2deg)}.p3{right:0;top:16%;transform:rotate(7deg)}
+@media(max-width:700px){.hero .wrap{grid-template-columns:1fr}.collage{max-width:440px;width:100%;margin:0 auto 24px;height:300px}}
+.ground{height:28px;background:#c9935a;box-shadow:inset 0 6px 0 #4fa560}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span>Sunnys</span>広島サニーズ</h1>
+      <p>2026年に立ち上げた、小学生の軟式野球クラブです。広島市の石内北・伴南・美鈴が丘学区の子どもたちが、のびのびと白球を追いかけています。</p>
+      <div class="btns"><a class="btn a" href="#join">体験してみる</a><a class="btn b" href="https://www.instagram.com/hiroshima.sunnys/">最新スケジュール</a></div>
+    </div>
+    <div class="collage" aria-label="練習風景の写真">
+      <figure class="p1"><img src="img/stretch.jpg" alt="人工芝でウォーミングアップする選手たち"></figure>
+      <figure class="p2"><img src="img/bat.jpg" alt="打席に立つ背番号8の選手"></figure>
+      <figure class="p3"><img src="img/run23.jpg" alt="塁上でリードをとる背番号2と3の選手"></figure>
+    </div>
+  </div>
+  <div class="ground"></div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.fact b{display:block;font-family:"Dela Gothic One";font-size:30px;color:var(--sky);line-height:1.2}
+.fact p{margin:6px 0 0;color:var(--sub)}
+.lead{font-size:17px;max-width:44em;margin:0}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;margin-bottom:28px}
+.intro img{width:100%;border-radius:16px;display:block;aspect-ratio:3/2;object-fit:cover}
+.intro figcaption{font-size:13px;color:var(--sub);margin-top:6px}
+.intro figure{margin:0}
+@media(max-width:700px){.intro{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap">
+  <h2>チーム紹介</h2>
+  <div class="intro">
+    <p class="lead">サニーズは2026年1月に創部した、新しいチームです。「質より量やね」を合言葉に、とにかくたくさんボールに触れて、野球を好きになることを大切にしています。新しいチームで集まった仲間たちと、一緒に成長していきましょう。</p>
+    <figure><img src="img/group.jpg" alt="遠征先で荷物を囲んで集合写真をとるメンバー"><figcaption>遠征先でみんなで集合!</figcaption></figure>
+  </div>
+  <div class="about">
+    <div class="fact"><b>2026年1月</b><p>創部。広島市の小学生による軟式野球クラブ</p></div>
+    <div class="fact"><b>3つの学区</b><p>石内北・伴南・美鈴が丘学区が中心。近隣学区からも大歓迎</p></div>
+    <div class="fact"><b>5年生 12名</b><p>で活動中(2026年秋時点)。1〜4年生のメンバーも募集しています</p></div>
+  </div>
+</div></section>
+
+<style>
+#photos{padding-inline:0}
+#photos h2,#photos .gnav{padding-inline:max(5vw,16px)}
+.ghead{display:flex;align-items:end;justify-content:space-between;gap:12px;max-width:calc(1100px + 10vw);margin:auto}
+.gnav{display:flex;gap:8px;padding-bottom:20px}
+.gnav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.gnav button:focus-visible{outline:3px solid var(--sky)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,16px) 16px;scrollbar-width:thin}
+.strip figure{flex:none;width:clamp(220px,28vw,300px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block;background:var(--line)}
+.strip figcaption{font-size:14px;color:var(--sub);margin-top:8px}
+</style>
+<section class="band" id="photos">
+  <div class="ghead"><h2>グラウンドの風景</h2><div class="gnav"><button type="button" id="gp" aria-label="前の写真">‹</button><button type="button" id="gn" aria-label="次の写真">›</button></div></div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<style>
+#practice{background:var(--night);color:#fff}
+.sched{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.slot{border-left:4px solid var(--sky);padding:6px 0 6px 18px}
+.slot .t{font-family:"Dela Gothic One";font-size:clamp(26px,4vw,34px);white-space:nowrap;line-height:1.2}
+.slot .d{color:var(--sky);font-weight:900}
+.slot p{margin:4px 0 0;color:#c4ccd8}
+.places{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0;padding:0;list-style:none}
+.places li{background:#ffffff14;border-radius:999px;padding:6px 14px;font-size:14px}
+.note{font-size:14px;color:#c4ccd8;margin-top:20px}
+</style>
+<section class="band" id="practice"><div class="wrap">
+  <h2>練習について</h2>
+  <div class="sched">
+    <div class="slot"><div class="d">平日(月・水 ほか)</div><div class="t">17:30〜19:00</div><p>石内北小学校で、学校帰りに練習</p></div>
+    <div class="slot"><div class="d">土曜日</div><div class="t">13:00〜17:00</div><p>公園グラウンドで練習(早朝練習の日もあり)</p></div>
+    <div class="slot"><div class="d">日曜日</div><div class="t">9:00〜12:00</div><p>練習、または練習試合・大会</p></div>
+  </div>
+  <ul class="places"><li>石内北小学校</li><li>石内南中央公園</li><li>石内流通第一公園</li><li>こころ南公園</li></ul>
+  <p class="note">※時間・場所は週によって変わります。最新の予定はInstagramで毎週お知らせしています。雨天中止のお知らせもInstagramから。</p>
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);max-width:720px}
+.tl li{position:relative;padding:0 0 26px 26px}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--sun);border:3px solid var(--bg)}
+.tl time{font-weight:900;color:var(--sun);white-space:nowrap}
+.tl h3{font-size:19px;margin:2px 0 4px}
+.tl p{margin:0;color:var(--sub)}
+</style>
+<section class="band" id="history"><div class="wrap">
+  <h2>サニーズのあゆみ</h2>
+  <ol class="tl">
+    <li><time>2026年1月</time><h3>広島サニーズ 誕生</h3><p>新しいチームとしてスタート。チームTシャツとキャップも完成。</p></li>
+    <li><time>2026年3月15日</time><h3>メンバー募集説明会/デビュー戦</h3><p>MIZUNO DREAM CUP 一回戦、東雲ジュニアさんと対戦。サニーズの初試合でした。</p></li>
+    <li><time>2026年4月</time><h3>平日の自主練がスタート</h3><p>「次の試合でなりたい自分」を目指して、練習量を増やしました。</p></li>
+    <li><time>2026年9〜10月</time><h3>1〜4年生 体験会</h3><p>下の学年のメンバー募集をスタート。たくさんの子が体験に来てくれました。</p></li>
+  </ol>
+</div></section>
+
+<style>
+#join{background:var(--sky);color:#08202e}
+.join{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.join ul{padding-left:1.2em;margin:0}.join li{margin-bottom:6px}
+.box{background:#fff;color:#101218;border-radius:18px;padding:24px;box-shadow:0 10px 0 #0b4f73}
+.box h3{font-size:20px;margin-bottom:10px}
+.mail{font-size:17px;font-weight:900;overflow-wrap:anywhere}
+.copy{min-height:44px;margin-top:10px;padding:0 18px;border:0;border-radius:999px;background:var(--night);color:#fff;font:700 15px "Zen Kaku Gothic New";cursor:pointer}
+.copy:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.box .btn{margin-top:14px;background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af);color:#fff}
+.jimg{width:100%;max-width:520px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin-top:20px;display:block}
+@media(max-width:700px){.join{grid-template-columns:1fr}}
+</style>
+<section class="band" id="join"><div class="wrap">
+  <h2>部員募集中!見学・体験はいつでも</h2>
+  <div class="join">
+    <div>
+      <p class="lead" style="margin-bottom:16px">野球をやったことがなくても大丈夫。新しいチームで、一緒に野球を始めてみませんか?</p>
+      <ul>
+        <li><b>対象:</b>小学生(男女)。とくに1〜4年生を募集中</li>
+        <li><b>持ち物:</b>飲み物、グローブ(貸し出しもあります。手ぶらでOK)</li>
+        <li><b>申込み:</b>見学は申込み不要。体験はお気軽にご連絡ください</li>
+        <li><b>学区:</b>石内北・伴南・美鈴が丘のほか、近隣学区からも歓迎</li>
+        <li><b>指導者も募集中:</b>一緒にチームを支えてくださる方、お気軽にご連絡ください</li>
+      </ul>
+      <img class="jimg" src="img/spring1.jpg" alt="春のグラウンドで練習する選手たち">
+    </div>
+    <div class="box">
+      <h3>お問い合わせ</h3>
+      <div class="mail" id="mail">hiroshima.sunnys@gmail.com</div>
+      <button class="copy" id="cp" type="button">アドレスをコピー</button><br>
+      <a class="btn" href="https://www.instagram.com/hiroshima.sunnys/">InstagramでDMする</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--night);color:#a9b3c2;text-align:center;padding:32px 16px;font-size:14px}
+footer .logo{font-size:32px;display:inline-block;margin-bottom:6px}
+</style>
+<footer>
+  <div class="logo">Sunnys</div>
+  <div>広島サニーズ|小学生軟式野球クラブ|EST. 2026</div>
+  <div style="margin-top:6px">Instagram:<a href="https://www.instagram.com/hiroshima.sunnys/">@hiroshima.sunnys</a></div>
+</footer>
+
+<script>
+{
+  const ph=[
+    ['catch','どっしり構えるキャッチャー'],['mount','試合前のアップ。山に囲まれたグラウンドで'],['court','みんなでストレッチ'],
+    ['p4','塁上で一息'],['ready','守備のかまえ'],['spring1','春のグラウンド'],['spring2','桜の咲く季節に'],
+    ['stretch','人工芝でウォーミングアップ'],['run23','次の塁をねらう'],['bat','打席に集中']
+  ];
+  const s=document.getElementById('strip');
+  s.innerHTML=ph.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+  const go=d=>s.scrollBy({left:d*(s.querySelector('figure').offsetWidth+14),behavior:'smooth'});
+  document.getElementById('gp').addEventListener('click',()=>go(-1));
+  document.getElementById('gn').addEventListener('click',()=>go(1));
+  s.tabIndex=0;s.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+}
+{
+  const b=document.getElementById('cp');
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(document.getElementById('mail').textContent);b.textContent='コピーしました';}
+    catch(e){b.textContent='長押しでコピーしてください';}
+    setTimeout(()=>{b.textContent='アドレスをコピー'},2000);
+  });
+}
+</script>
+</body>
+</html>
